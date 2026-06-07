@@ -1,0 +1,1 @@
+['cod]\n*$py.class\n.pytest_cache/\n.coverage\nhtmlcov/\n\n# Environment\n.env\n.env.local\n*.env\n\n# OS\n.DS_Store\nThumbs.db\n\n# IDE\n.vscode/\n.idea/\n*.swp\n*.swo\n\n# Logs\n*.log\n\n# Pi runtime\n.pi/\n*.pid\n\n# Test outputs\ntest_output/\ncoverage/']
